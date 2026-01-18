@@ -1,0 +1,11 @@
+# robots.txt for Evolvem
+
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Disallow admin or api routes (if you add them later)
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://www.evolvem.app/sitemap.xml
