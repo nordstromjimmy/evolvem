@@ -12,21 +12,13 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 py-12 overflow-hidden">
       <div className="max-w-6xl mx-auto text-center relative z-10">
         {/* Logo */}
         <div
-          className={`inline-block mb-8 ${mounted ? "animate-scale-in" : "opacity-0"}`}
+          className={`inline-block mb-6 ${mounted ? "animate-scale-in" : "opacity-0"}`}
         >
           <div className="relative">
-            {/*             <Image
-              src="/logo.png"
-              alt="Evolvem Logo"
-              width={200}
-              height={200}
-              className="mx-auto mb-6 animate-float"
-              priority
-            /> */}
             <h1
               className="font-orbitron text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-bold bg-clip-text text-transparent"
               style={{
@@ -34,8 +26,9 @@ export function Hero() {
                   "linear-gradient(to right, #ff6f11, #fd526a, #2facec)",
               }}
             >
-              EVOLVEM
+              evolvem
             </h1>
+
             <div
               className="absolute -inset-4 blur-2xl -z-10"
               style={{
@@ -46,7 +39,17 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Tagline */}
+        {/* Tagline and Logo*/}
+        {
+          <Image
+            src="/logo2.png"
+            alt="Evolvem Logo"
+            width={200}
+            height={200}
+            className="mx-auto animate-float"
+            priority
+          />
+        }
         <p
           className={`font-orbitron text-xl sm:text-2xl md:text-3xl mb-4 tracking-wider ${mounted ? "animate-slide-up-delay-1" : "opacity-0"}`}
           style={{ color: "#7bb9ff" }}
@@ -130,7 +133,7 @@ export function Hero() {
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <div className="hidden sm:block absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce z-50">
         <ArrowDown className="w-6 h-6 text-slate-500" />
       </div>
     </section>
