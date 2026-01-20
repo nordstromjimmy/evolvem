@@ -38,7 +38,7 @@ export default function PrivacyPolicy() {
             >
               PRIVACY POLICY
             </h1>
-            <p className="text-slate-400">Last updated: January 18, 2026</p>
+            <p className="text-slate-400">Last updated: January 1, 2026</p>
           </div>
 
           {/* Content */}

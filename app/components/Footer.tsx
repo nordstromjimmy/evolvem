@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Twitter, Mail } from "lucide-react";
+import { Twitter, Mail, Instagram } from "lucide-react";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -93,6 +93,11 @@ export function Footer() {
                 href="https://x.com/evolvemapp"
                 icon={Twitter}
                 label="Twitter"
+              />
+              <SocialLink
+                href="https://www.instagram.com/evolvem.app/"
+                icon={Instagram}
+                label="Instagram"
               />
               <SocialLink
                 href="mailto:info@evolvem.app"
