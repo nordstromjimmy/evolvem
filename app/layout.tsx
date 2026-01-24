@@ -42,7 +42,7 @@ const structuredData = {
 export const metadata: Metadata = {
   // Enhanced title with template for subpages
   title: {
-    default: "Evolvem - Level Up Your Life Through Gamified Productivity",
+    default: "Evolvem - Level up your life through gamified productivity",
     template: "%s | Evolvem",
   },
   description:

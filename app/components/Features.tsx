@@ -13,7 +13,7 @@ const features = [
     accentColor: "#feb62b",
     stats: [
       { label: "XP per Task", value: "10-100" },
-      { label: "Levels", value: "∞" },
+      { label: "Levels", value: "100+" },
     ],
   },
   {

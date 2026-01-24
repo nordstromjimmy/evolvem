@@ -51,7 +51,7 @@ export function Hero() {
           />
         }
         <p
-          className={`font-orbitron text-xl sm:text-2xl md:text-3xl mb-4 tracking-wider ${mounted ? "animate-slide-up-delay-1" : "opacity-0"}`}
+          className={`font-orbitron text-xl sm:text-2xl md:text-2xl font-bold mb-4 tracking-wider ${mounted ? "animate-slide-up-delay-1" : "opacity-0"}`}
           style={{ color: "#7bb9ff" }}
         >
           LEVEL UP YOUR LIFE
@@ -124,7 +124,7 @@ export function Hero() {
           <StatCard
             icon={Target}
             label="Goal Tracking"
-            description="Level up your life"
+            description="Stick to your goals"
             // color="#fd526a"
             color="#7bb9ff"
             delay="0.4s"
